@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kameera Randima Hemachandra</h1>
-<h3 align="center">A passionate full stack web and mobile app developer from Sri Lanka</h3>
+<h3 align="center">A passionate full stack web and mobile app developer from Australia</h3>
 
 - 🔭 I’m currently working on **Safe Drive Mobile Application**
 
